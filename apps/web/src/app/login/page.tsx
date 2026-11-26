@@ -18,9 +18,6 @@ export default function LoginPage(): React.ReactElement {
           </p>
         </header>
         <LoginForm />
-        <p className="text-center text-xs text-ink-500">
-          Ambiente DEMO. Credenciais seedadas em <code>docs/DEPLOYMENT_AND_OPERATIONS.md</code>.
-        </p>
       </div>
     </main>
   );
